@@ -97,7 +97,7 @@ export const projetos = [
       "Preço é o motivo de 40% dos cancelamentos",
     ],
     ferramentas: ["Power BI", "Power Query", "DAX", "Python"],
-    link: "",
+    link: "https://github.com/Gbarboza19/vendas-margem-churn",
   },
   {
     id: "mdr",
